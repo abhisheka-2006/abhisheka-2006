@@ -93,10 +93,6 @@
 
 ## 📊 GitHub Statistics
 
-## 📈 Contribution Activity
-
-## 📈 My GitHub Contributions
-
 <p align="center">
   <img
     src="https://ghchart.rshah.org/409ba5/abhisheka-2006"
