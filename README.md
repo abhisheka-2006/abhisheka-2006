@@ -93,9 +93,10 @@
 
 ## 📊 GitHub Statistics
 
+## 📈 Contribution Activity
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abhisheka-2006&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhisheka-2006&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhisheka-2006&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 </p>
 
 ---
