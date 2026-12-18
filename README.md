@@ -61,48 +61,6 @@
 
 ---
 
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-<h3 align="center">Gear Rent Pro</h3>
-<p align="center">
-  JavaFX desktop application designed for equipment rental management, including inventory, customer management, and reservations.
-  <br/><br/>
-  <a href="https://github.com/abhisheka-2006/Gear-Rent-Pro">
-    <strong>View Project →</strong>
-  </a>
-</p>
-</td>
-
-<td width="50%">
-<h3 align="center">Food Ordering System</h3>
-<p align="center">
-  Food ordering application featuring user authentication, food browsing, and order management.
-  <br/><br/>
-  <a href="https://github.com/abhisheka-2006/Food-Ordering-System">
-    <strong>View Project →</strong>
-  </a>
-</p>
-</td>
-</tr>
-</table>
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img
-    src="https://ghchart.rshah.org/409ba5/abhisheka-2006"
-    alt="Isuri's GitHub Contribution Graph"
-    width="100%"
-  />
-</p>
-
----
-
 ## 🔥 GitHub Streak
 
 <p align="center">
