@@ -90,3 +90,28 @@ View Project
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhisheka-2006&layout=compact&theme=tokyonight" height="165" />
 </p>
 
+
+<h3 align="left">🌐 Connect With Me</h3>
+
+<p align="left">
+<a href="https://linkedin.com/in/isuri-abhisheka-ba83ab386/" target="_blank">
+<img src="https://skillicons.dev/icons?i=linkedin" height="40" />
+</a>
+<a href="https://github.com/abhisheka-2006" target="_blank">
+<img src="https://skillicons.dev/icons?i=github" height="40" />
+</a>
+</p>
+
+<h3 align="left">💡 My Interests</h3>
+
+- Full-Stack Development
+- Software Engineering
+- Artificial Intelligence
+- Database Management
+- Continuous Learning
+
+<p align="center">
+  <i>"Building skills today, creating solutions tomorrow."</i> ✨
+</p>
+
+
