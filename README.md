@@ -95,8 +95,14 @@
 
 ## 📈 Contribution Activity
 
+## 📈 My GitHub Contributions
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhisheka-2006&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+  <img
+    src="https://ghchart.rshah.org/409ba5/abhisheka-2006"
+    alt="Isuri's GitHub Contribution Graph"
+    width="100%"
+  />
 </p>
 
 ---
