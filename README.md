@@ -38,6 +38,12 @@
 - IntelliJ IDEA
 - VS Code
 
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,js,html,css,react,nodejs,mysql,git,github,vscode,idea" />
+</p>
+
+
 ### 📂 Featured Projects
 
 - **Gear Rent Pro** – Equipment Rental Management System
@@ -52,3 +58,12 @@
 <p align="center">
   <i>Always learning, always growing! ✨</i>
 </p>
+
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=abhisheka-2006&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhisheka-2006&layout=compact&theme=tokyonight" height="165" />
+</p>
+
