@@ -1,4 +1,4 @@
-```html
+
 <p align="center">
   <img src="./Lavender Developer Portfolio Banner.png" width="100%" alt="Isuri Abhisheka GitHub Banner" />
 </p>
@@ -143,4 +143,3 @@
 <p align="center">
   <i>"Building skills today, creating solutions tomorrow." ✨</i>
 </p>
-```
