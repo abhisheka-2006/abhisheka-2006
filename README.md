@@ -44,10 +44,33 @@
 </p>
 
 
-### 📂 Featured Projects
 
-- **Gear Rent Pro** – Equipment Rental Management System
-- **Food Ordering System** – Full-Stack Food Ordering Application
+### 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+<h3 align="center">Gear Rent Pro</h3>
+<p align="center">
+A JavaFX desktop application for managing equipment rentals, inventory, customers, reservations and returns.
+<br/><br/>
+<a href="https://github.com/abhisheka-2006/Gear-Rent-Pro">
+View Project
+</a>
+</p>
+</td>
+<td width="50%">
+<h3 align="center">Food Ordering System</h3>
+<p align="center">
+A full-stack food ordering application featuring user authentication, food browsing, cart management and order tracking.
+<br/><br/>
+<a href="https://github.com/abhisheka-2006/Food-Ordering-System">
+View Project
+</a>
+</p>
+</td>
+</tr>
+</table>
 
 ### 📫 Connect With Me
 
