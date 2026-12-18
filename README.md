@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./github-banner.png" width="100%" />
+  <img src="Lavender Developer Portfolio Banner.png" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Isuri Abhisheka</h1>
